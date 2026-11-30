@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mohammad Nur Uthman | Cybersecurity Portfolio</title>
+  <meta name="description" content="Portfolio of Mohammad Nur Uthman, Diploma in Cybersecurity & Digital Forensics student at Temasek Polytechnic.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a href="#top" class="brand"><span class="prompt">~/</span>uthman</a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+      <nav class="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#modules">Modules</a>
+        <a href="#projects">Projects</a>
+        <a href="#certs">Certifications</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero wrap">
+      <div class="hero-text">
+        <p class="eyebrow">Cybersecurity &amp; Digital Forensics · Temasek Polytechnic</p>
+        <h1>Mohammad Nur Uthman<br><span class="muted">Bin Norizham</span></h1>
+        <p class="lead">Aspiring <strong>digital forensics</strong> and <strong>SOC analyst</strong>. I examine disk images, trace user activity through artefacts, and build and harden enterprise networks.</p>
+        <div class="hero-cta">
+          <a class="btn primary" href="#projects">View projects</a>
+          <a class="btn" href="#contact">Get in touch</a>
+        </div>
+        <ul class="stats">
+          <li><b>3.28</b><span>Current CGPA</span></li>
+          <li><b>6</b><span>Certifications</span></li>
+          <li><b>2028</b><span>Graduating</span></li>
+        </ul>
+      </div>
+      <div class="terminal" aria-label="Terminal summary">
+        <div class="term-bar"><i></i><i></i><i></i><span>uthman@kali: ~</span></div>
+        <pre class="term-body" id="term"></pre>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section wrap">
+      <h2><span class="num">01</span> About me</h2>
+      <div class="about-grid">
+        <div>
+          <p>I'm a Diploma in Cybersecurity &amp; Digital Forensics student at Temasek Polytechnic (Apr 2025 – May 2028). I enjoy the investigative side of security: verifying evidence integrity, recovering what's hidden, and turning artefacts into a timeline that holds up.</p>
+          <p>Outside class I'm working through TryHackMe's <strong>SOC Level 1</strong> path to build hands-on blue-team skills in packet analysis, log investigation and incident triage. I also train with the Temasek Polytechnic Archery CCA.</p>
+        </div>
+        <div class="card now">
+          <h3>Currently</h3>
+          <ul class="check">
+            <li><span class="dot live"></span>TryHackMe SOC Level 1 path (in progress)</li>
+            <li><span class="dot"></span>Year 2, Diploma in CDF</li>
+            <li><span class="dot"></span>Seeking digital forensics / SOC internship</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section wrap">
+      <h2><span class="num">02</span> Skills &amp; tools</h2>
+      <div class="filters" role="tablist" id="skill-filters"></div>
+      <div class="skills-grid" id="skills-grid"></div>
+      <!--Generic skills-->
+      <h3 class="sub">Generic skills</h3>
+      <div class="soft-grid">
+        <div class="card"><h4>Time management</h4><p>Balance archery CCA training with coursework and project deadlines.</p></div>
+        <div class="card"><h4>Teamwork &amp; communication</h4><p>Assign roles and keep teammates aligned to deliver strong project outcomes.</p></div>
+        <div class="card"><h4>Critical thinking</h4><p>Separate verified facts from inferences when reporting forensic findings.</p></div>
+        <div class="card"><h4>Documentation</h4><p>Write clear case reports and configuration records others can follow.</p></div>
+      </div>
+    </section>
+
+    <!-- MODULES -->
+    <section id="modules" class="section wrap">
+      <h2><span class="num">03</span> Diploma modules</h2>
+      <p class="section-lead">Key modules from my Diploma in Cybersecurity &amp; Digital Forensics and what I took away from each.</p>
+      <div class="modules-grid" id="modules-grid"></div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section wrap">
+      <h2><span class="num">04</span> Projects</h2>
+      <div class="projects">
+        <article class="project card">
+          <div class="project-head">
+            <span class="tag">Digital Forensics</span>
+            <span class="date">Mar – May 2026</span>
+          </div>
+          <h3>Digital Forensics Case Analysis</h3>
+          <p>Examined a forensic disk image end to end to reconstruct a suspect's activity and uncover a hidden payload.</p>
+          <ul class="bullets">
+            <li><b>Evidence integrity:</b> verified a bit-for-bit copy with an MD5 hash before any examination.</li>
+            <li><b>Steganography:</b> identified a hidden JPHide payload by checking file signatures and hashes, detected it with StegDetect, then attempted extraction with StegBreak and JPHSWIN.</li>
+            <li><b>Timeline reconstruction:</b> used registry artefacts to establish that TrueCrypt was installed before the related folder access and email exchanges.</li>
+            <li><b>Reporting:</b> separated verified facts from inferences in the final case report.</li>
+          </ul>
+          <div class="chips"><span>FTK</span><span>Autopsy</span><span>HxD</span><span>StegDetect</span><span>StegBreak</span><span>JPHSWIN</span><span>Registry analysis</span><span>MD5</span></div>
+        </article>
+
+        <article class="project card">
+          <div class="project-head">
+            <span class="tag net">Networking</span>
+            <span class="date">Mar – May 2026</span>
+          </div>
+          <h3>Enterprise Network Configuration Lab</h3>
+          <p>Designed and configured a multi-area enterprise topology in Cisco Packet Tracer, then hardened it.</p>
+          <ul class="bullets">
+            <li><b>Routing:</b> set up multi-area OSPF across the enterprise topology.</li>
+            <li><b>NAT:</b> implemented PAT/NAT with an ACL and confirmed live translations.</li>
+            <li><b>Hardening:</b> secured router and switch configurations.</li>
+            <li><b>Resilience &amp; visibility:</b> proposed SNMP monitoring and HSRP gateway redundancy.</li>
+          </ul>
+          <div class="chips"><span>Packet Tracer</span><span>OSPF</span><span>PAT/NAT</span><span>ACL</span><span>HSRP</span><span>SNMP</span><span>Device hardening</span></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CERTS -->
+    <section id="certs" class="section wrap">
+      <h2><span class="num">05</span> Licenses &amp; certifications</h2>
+      <div class="certs-grid" id="certs-grid"></div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="section wrap">
+      <h2><span class="num">06</span> Education &amp; activities</h2>
+      <ol class="timeline">
+        <li>
+          <span class="when">Apr 2025 – May 2028</span>
+          <h3>Diploma in Cybersecurity &amp; Digital Forensics</h3>
+          <p class="where">Temasek Polytechnic</p>
+          <p>Current CGPA <b>3.28</b>.</p>
+        </li>
+        <li>
+          <span class="when">2025 – 2026</span>
+          <h3>Member, Archery CCA</h3>
+          <p class="where">Temasek Polytechnic</p>
+          <p>Balanced training with schoolwork and volunteered at the selection event for new members.</p>
+        </li>
+        <li>
+          <span class="when">Jan 2023 – Dec 2024</span>
+          <h3>GCE 'O' Levels</h3>
+          <p class="where">Madrasah Wak Tanjong Al-Islamiah</p>
+          <p>7 credits, with distinctions in Science (Physics, Chemistry).</p>
+        </li>
+        <li>
+          <span class="when">Secondary school</span>
+          <h3>GCE 'N' Levels</h3>
+          <p class="where">Madrasah Wak Tanjong Al-Islamiah</p>
+          <p>3 credits, with distinctions in Mathematics and Malay.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section wrap contact">
+      <h2><span class="num">07</span> Contact</h2>
+      <p class="section-lead">Open to internship opportunities in digital forensics, incident response and SOC operations.</p>
+      <div class="hero-cta">
+        <a class="btn primary" href="mailto:nuruthman05@gmail.com">nuruthman05@gmail.com</a>
+        <!-- TODO: replace # with your LinkedIn profile URL -->
+        <a class="btn" href="www.linkedin.com/in/uthman-bin-norizham-57b67b373" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <span>© <span id="year"></span> Mohammad Nur Uthman Bin Norizham</span>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
