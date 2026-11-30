@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Explore Mode | Mohammad Nur Uthman</title>
+  <meta name="description" content="Walk around and explore Mohammad Nur Uthman's cybersecurity portfolio as a small game.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="game.css">
+</head>
+<body>
+  <canvas id="game" aria-label="Explorable portfolio map. Use the classic site link for a text version."></canvas>
+
+  <!-- HUD -->
+  <div class="hud top-left">
+    <a href="index.html" class="brand"><span class="prompt">~/</span>uthman</a>
+    <div class="progress">
+      <span id="found-text">Found 0 / 0</span>
+      <div class="bar"><i id="found-bar"></i></div>
+    </div>
+  </div>
+  <div class="hud top-right">
+    <canvas id="minimap" title="Click a room to fast travel"></canvas>
+    <div class="hud-buttons">
+      <a class="hud-btn" href="index.html">Classic site</a>
+    </div>
+  </div>
+  <div class="hud bottom-hint" id="hint">WASD / arrows to move · Shift to run · E to interact · click the map to fast travel</div>
+
+  <!-- Touch controls -->
+  <div class="joy" id="joy" hidden><i id="joy-knob"></i></div>
+  <button class="action-btn" id="action-btn" hidden aria-label="Interact">E</button>
+
+  <!-- Room / event toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Info panel -->
+  <div class="panel-wrap" id="panel-wrap" hidden>
+    <div class="panel" role="dialog" aria-modal="true" aria-labelledby="panel-title">
+      <button class="panel-close" id="panel-close" aria-label="Close">✕</button>
+      <p class="panel-kicker" id="panel-kicker"></p>
+      <h2 id="panel-title"></h2>
+      <div class="panel-body" id="panel-body"></div>
+      <p class="panel-foot">Press <kbd>Esc</kbd> or <kbd>E</kbd> to close</p>
+    </div>
+  </div>
+
+  <!-- Intro -->
+  <div class="intro" id="intro">
+    <div class="intro-card">
+      <p class="eyebrow">Explore mode</p>
+      <h1>Welcome to my portfolio HQ</h1>
+      <p>I'm <b>Nur Uthman</b>, a Cybersecurity &amp; Digital Forensics student at Temasek Polytechnic. Walk around the facility and inspect anything with a <span class="excl">!</span> above it to see my certifications, skills, modules and projects.</p>
+      <ul class="keys">
+        <li><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> or arrows: move</li>
+        <li><kbd>Shift</kbd>: run</li>
+        <li><kbd>E</kbd> / <kbd>Space</kbd>: interact</li>
+        <li>Minimap: click a room to fast travel</li>
+      </ul>
+      <p class="touch-note">On a phone: drag anywhere on the left to move, tap <b>E</b> to interact.</p>
+      <div class="intro-actions">
+        <button class="btn primary" id="start-btn">Start exploring</button>
+        <a class="btn" href="index.html">View classic site</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>

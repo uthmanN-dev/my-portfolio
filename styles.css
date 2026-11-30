@@ -218,3 +218,7 @@ p { margin: 0 0 1em; }
   .footer { flex-direction: column; gap: 8px; }
   .term-body { font-size: 12px; min-height: 260px; }
 }
+
+/* EXPLORE MODE LINKS */
+.nav-links a.nav-play { color: var(--accent); }
+.btn.play { border-color: rgba(61, 220, 151, .45); color: var(--accent); }
